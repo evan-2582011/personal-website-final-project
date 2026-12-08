@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evan Natanael - Mengenai</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+  <header class="bg-slate-900 text-white shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold text-white">Evan Natanael</a>
+
+      <button id="menu-button" class="md:hidden px-3 py-1 border border-slate-600 rounded text-lg">
+        &#9776;
+      </button>
+
+      <nav class="hidden md:block">
+        <ul class="flex space-x-6">
+          <li><a href="index.html" class="text-slate-200 hover:text-indigo-300">Utama</a></li>
+          <li><a href="about.html" class="text-indigo-300 font-semibold underline">Mengenai</a></li>
+          <li><a href="portfolio.html" class="text-slate-200 hover:text-indigo-300">Portfolio</a></li>
+          <li><a href="grade.html" class="text-slate-200 hover:text-indigo-300">Nilai</a></li>
+          <li><a href="registration.html" class="text-slate-200 hover:text-indigo-300">Daftar</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <nav id="mobile-menu" class="hidden md:hidden bg-slate-800 px-4 pb-4">
+      <ul class="flex flex-col space-y-2 pt-2">
+        <li><a href="index.html" class="block py-1 text-slate-200 hover:text-indigo-300">Utama</a></li>
+        <li><a href="about.html" class="block py-1 text-indigo-300 font-semibold">Mengenai</a></li>
+        <li><a href="portfolio.html" class="block py-1 text-slate-200 hover:text-indigo-300">Portfolio</a></li>
+        <li><a href="grade.html" class="block py-1 text-slate-200 hover:text-indigo-300">Nilai</a></li>
+        <li><a href="registration.html" class="block py-1 text-slate-200 hover:text-indigo-300">Daftar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <section class="bg-slate-800 text-white py-12">
+      <div class="max-w-5xl mx-auto px-4 flex flex-col md:flex-row items-center gap-8">
+        <div class="flex justify-center">
+          <img src="assets/images/foto-evan.jpg" alt="Foto Evan Natanael" class="w-48 h-48 rounded-full object-cover border-4 border-indigo-400 shadow">
+        </div>
+        <div class="text-center md:text-left">
+          <h1 class="text-3xl md:text-4xl font-bold mb-2">Tentang Saya</h1>
+          <p class="text-indigo-300 text-lg mb-3">Evan Natanael</p>
+          <p class="text-slate-200 max-w-2xl">
+            Saya adalah mahasiswa Teknologi Informasi yang sedang mendalami pengembangan web. Saya senang memecahkan masalah dan mempelajari teknologi baru di bidang IT.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-5xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+        <h2 class="text-xl font-bold text-indigo-900 mb-4">Informasi Diri</h2>
+        <table class="w-full text-left">
+          <tbody>
+            <tr>
+              <td class="font-semibold text-slate-700 py-1.5 w-32 align-top">Nama</td>
+              <td class="text-slate-600 py-1.5">: Evan Natanael</td>
+            </tr>
+            <tr>
+              <td class="font-semibold text-slate-700 py-1.5 align-top">Universitas</td>
+              <td class="text-slate-600 py-1.5">: Universitas Advent Indonesia</td>
+            </tr>
+            <tr>
+              <td class="font-semibold text-slate-700 py-1.5 align-top">Fakultas</td>
+              <td class="text-slate-600 py-1.5">: Teknologi Informasi</td>
+            </tr>
+            <tr>
+              <td class="font-semibold text-slate-700 py-1.5 align-top">Asal</td>
+              <td class="text-slate-600 py-1.5">: Berastagi, Tanah Karo</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+        <h2 class="text-xl font-bold text-indigo-900 mb-4">Pendidikan</h2>
+        <div class="space-y-4 border-l-4 border-indigo-400 pl-4">
+          <div>
+            <p class="font-semibold text-slate-800">Universitas Advent Indonesia</p>
+            <p class="text-sm text-slate-500">S1 Teknologi Informasi (2025 - Sekarang)</p>
+          </div>
+          <div>
+            <p class="font-semibold text-slate-800">SMA SLA Martoba</p>
+            <p class="text-sm text-slate-500">Pematang Siantar (Lulus 2025)</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+        <h2 class="text-xl font-bold text-indigo-900 mb-4">Kemampuan Teknis</h2>
+        <ul class="flex flex-wrap gap-2">
+          <li class="bg-indigo-50 text-indigo-800 border border-indigo-200 px-3 py-1 rounded text-sm font-medium">HTML5</li>
+          <li class="bg-indigo-50 text-indigo-800 border border-indigo-200 px-3 py-1 rounded text-sm font-medium">CSS3</li>
+          <li class="bg-indigo-50 text-indigo-800 border border-indigo-200 px-3 py-1 rounded text-sm font-medium">JavaScript</li>
+          <li class="bg-indigo-50 text-indigo-800 border border-indigo-200 px-3 py-1 rounded text-sm font-medium">MySQL</li>
+          <li class="bg-indigo-50 text-indigo-800 border border-indigo-200 px-3 py-1 rounded text-sm font-medium">Git &amp; GitHub</li>
+        </ul>
+      </section>
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+        <h2 class="text-xl font-bold text-indigo-900 mb-4">Keterampilan</h2>
+        <ul class="flex flex-wrap gap-2">
+          <li class="bg-slate-100 text-slate-700 border border-slate-200 px-3 py-1 rounded text-sm font-medium">Kerja Sama Tim</li>
+          <li class="bg-slate-100 text-slate-700 border border-slate-200 px-3 py-1 rounded text-sm font-medium">Pemecahan Masalah</li>
+          <li class="bg-slate-100 text-slate-700 border border-slate-200 px-3 py-1 rounded text-sm font-medium">Manajemen Waktu</li>
+        </ul>
+      </section>
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+        <h2 class="text-xl font-bold text-indigo-900 mb-4">Ketertarikan</h2>
+        <ul class="list-disc list-inside space-y-1 text-slate-600">
+          <li>Pengembangan website</li>
+          <li>Sistem informasi</li>
+          <li>Mempelajari teknologi baru</li>
+        </ul>
+      </section>
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+        <h2 class="text-xl font-bold text-indigo-900 mb-4">Cita-Cita</h2>
+        <p class="text-slate-600">
+          Saya ingin menjadi programmer dan web developer yang profesional serta bisa membuat karya yang bermanfaat untuk masa depan.
+        </p>
+      </section>
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6 md:col-span-2">
+        <h2 class="text-xl font-bold text-indigo-900 mb-3">Pengalaman Akademik</h2>
+        <p class="text-slate-600 mb-3">
+          Pengalaman saya sejauh ini berasal dari tugas dan proyek mata kuliah di kampus.
+        </p>
+        <a href="portfolio.html" class="text-indigo-600 font-semibold underline hover:text-indigo-800">
+          Lihat proyek saya di halaman Portfolio
+        </a>
+      </section>
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6 md:col-span-2">
+        <h2 class="text-xl font-bold text-indigo-900 mb-4">Hubungi Saya</h2>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="https://github.com/evan-2582011" target="_blank" class="bg-indigo-600 text-white px-6 py-2.5 rounded font-semibold text-center hover:bg-indigo-700">
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/evan-natanael-peranginangin-47ab6744a/" target="_blank" class="border border-slate-300 text-slate-700 px-6 py-2.5 rounded font-semibold text-center hover:bg-slate-100">
+            LinkedIn
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-300 py-5">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between text-sm gap-2">
+      <p>&copy; 2026 Evan Natanael</p>
+      <p>Tugas Akhir Web Programming I</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

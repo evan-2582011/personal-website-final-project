@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evan Natanael - Pendaftaran</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+  <header class="bg-slate-900 text-white shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold text-white">Evan Natanael</a>
+
+      <button id="menu-button" class="md:hidden px-3 py-1 border border-slate-600 rounded text-lg">
+        &#9776;
+      </button>
+
+      <nav class="hidden md:block">
+        <ul class="flex space-x-6">
+          <li><a href="index.html" class="text-slate-200 hover:text-indigo-300">Utama</a></li>
+          <li><a href="about.html" class="text-slate-200 hover:text-indigo-300">Mengenai</a></li>
+          <li><a href="portfolio.html" class="text-slate-200 hover:text-indigo-300">Portfolio</a></li>
+          <li><a href="grade.html" class="text-slate-200 hover:text-indigo-300">Nilai</a></li>
+          <li><a href="registration.html" class="text-indigo-300 font-semibold underline">Daftar</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <nav id="mobile-menu" class="hidden md:hidden bg-slate-800 px-4 pb-4">
+      <ul class="flex flex-col space-y-2 pt-2">
+        <li><a href="index.html" class="block py-1 text-slate-200 hover:text-indigo-300">Utama</a></li>
+        <li><a href="about.html" class="block py-1 text-slate-200 hover:text-indigo-300">Mengenai</a></li>
+        <li><a href="portfolio.html" class="block py-1 text-slate-200 hover:text-indigo-300">Portfolio</a></li>
+        <li><a href="grade.html" class="block py-1 text-slate-200 hover:text-indigo-300">Nilai</a></li>
+        <li><a href="registration.html" class="block py-1 text-indigo-300 font-semibold">Daftar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <section class="bg-slate-800 text-white py-10">
+      <div class="max-w-5xl mx-auto px-4 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold mb-2">Pendaftaran</h1>
+        <p class="text-slate-300">Lengkapi data di bawah ini untuk melakukan pendaftaran.</p>
+      </div>
+    </section>
+
+    <div class="max-w-2xl mx-auto px-4 py-10">
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+        <form id="registration-form" novalidate class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="first-name" class="block font-semibold text-slate-700 mb-1">Nama Depan</label>
+              <input type="text" id="first-name" placeholder="Contoh: Budi" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+              <p id="error-first-name" class="hidden text-rose-600 text-sm mt-1"></p>
+            </div>
+            <div>
+              <label for="last-name" class="block font-semibold text-slate-700 mb-1">Nama Belakang</label>
+              <input type="text" id="last-name" placeholder="Contoh: Santoso" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+              <p id="error-last-name" class="hidden text-rose-600 text-sm mt-1"></p>
+            </div>
+          </div>
+
+          <div>
+            <label for="nim" class="block font-semibold text-slate-700 mb-1">NIM</label>
+            <input type="text" id="nim" placeholder="Contoh: 2582001" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+            <p id="error-nim" class="hidden text-rose-600 text-sm mt-1"></p>
+          </div>
+
+          <div>
+            <label for="phone" class="block font-semibold text-slate-700 mb-1">Nomor Telepon</label>
+            <input type="text" id="phone" placeholder="Contoh: 081234567890" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+            <p id="error-phone" class="hidden text-rose-600 text-sm mt-1"></p>
+          </div>
+
+          <div>
+            <label for="email" class="block font-semibold text-slate-700 mb-1">Email</label>
+            <input type="text" id="email" placeholder="Contoh: budi.santoso@unai.edu" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+            <p id="error-email" class="hidden text-rose-600 text-sm mt-1"></p>
+          </div>
+
+          <div>
+            <label for="password" class="block font-semibold text-slate-700 mb-1">Kata Sandi</label>
+            <input type="password" id="password" placeholder="8-16 karakter" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+            <p id="error-password" class="hidden text-rose-600 text-sm mt-1"></p>
+          </div>
+
+          <button type="submit" class="w-full bg-indigo-600 text-white px-6 py-2.5 rounded font-semibold hover:bg-indigo-700">
+            Kirim
+          </button>
+        </form>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="bg-slate-900 text-slate-300 py-5">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between text-sm gap-2">
+      <p>&copy; 2026 Evan Natanael</p>
+      <p>Tugas Akhir Web Programming I</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/registration.js"></script>
+</body>
+</html>

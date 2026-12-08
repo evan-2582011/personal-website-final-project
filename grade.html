@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evan Natanael - Sistem Nilai</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+  <header class="bg-slate-900 text-white shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-xl font-bold text-white">Evan Natanael</a>
+
+      <button id="menu-button" class="md:hidden px-3 py-1 border border-slate-600 rounded text-lg">
+        &#9776;
+      </button>
+
+      <nav class="hidden md:block">
+        <ul class="flex space-x-6">
+          <li><a href="index.html" class="text-slate-200 hover:text-indigo-300">Utama</a></li>
+          <li><a href="about.html" class="text-slate-200 hover:text-indigo-300">Mengenai</a></li>
+          <li><a href="portfolio.html" class="text-slate-200 hover:text-indigo-300">Portfolio</a></li>
+          <li><a href="grade.html" class="text-indigo-300 font-semibold underline">Nilai</a></li>
+          <li><a href="registration.html" class="text-slate-200 hover:text-indigo-300">Daftar</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <nav id="mobile-menu" class="hidden md:hidden bg-slate-800 px-4 pb-4">
+      <ul class="flex flex-col space-y-2 pt-2">
+        <li><a href="index.html" class="block py-1 text-slate-200 hover:text-indigo-300">Utama</a></li>
+        <li><a href="about.html" class="block py-1 text-slate-200 hover:text-indigo-300">Mengenai</a></li>
+        <li><a href="portfolio.html" class="block py-1 text-slate-200 hover:text-indigo-300">Portfolio</a></li>
+        <li><a href="grade.html" class="block py-1 text-indigo-300 font-semibold">Nilai</a></li>
+        <li><a href="registration.html" class="block py-1 text-slate-200 hover:text-indigo-300">Daftar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <section class="bg-slate-800 text-white py-10">
+      <div class="max-w-5xl mx-auto px-4 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold mb-2">Sistem Penilaian</h1>
+        <p class="text-slate-300">Masukkan tiga nilai mahasiswa untuk menghitung nilai akhir.</p>
+      </div>
+    </section>
+
+    <div class="max-w-5xl mx-auto px-4 py-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+      <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+        <h2 class="text-xl font-bold text-indigo-900 mb-4">Input Data Nilai</h2>
+
+        <div id="feedback" class="hidden mb-4 p-3 rounded text-sm font-medium"></div>
+
+        <form id="grade-form" novalidate class="space-y-4">
+          <div>
+            <label for="student-name" class="block font-semibold text-slate-700 mb-1">Nama Mahasiswa</label>
+            <input type="text" id="student-name" placeholder="Contoh: Budi Santoso" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+            <p id="error-name" class="hidden text-rose-600 text-sm mt-1"></p>
+          </div>
+
+          <div>
+            <label for="student-nim" class="block font-semibold text-slate-700 mb-1">NIM</label>
+            <input type="text" id="student-nim" placeholder="Contoh: 2582001" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+            <p id="error-nim" class="hidden text-rose-600 text-sm mt-1"></p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label for="score1" class="block font-semibold text-slate-700 mb-1">Nilai 1</label>
+              <input type="text" id="score1" placeholder="0 - 100" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+              <p id="error-score1" class="hidden text-rose-600 text-sm mt-1"></p>
+            </div>
+            <div>
+              <label for="score2" class="block font-semibold text-slate-700 mb-1">Nilai 2</label>
+              <input type="text" id="score2" placeholder="0 - 100" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+              <p id="error-score2" class="hidden text-rose-600 text-sm mt-1"></p>
+            </div>
+            <div>
+              <label for="score3" class="block font-semibold text-slate-700 mb-1">Nilai 3</label>
+              <input type="text" id="score3" placeholder="0 - 100" class="w-full border border-slate-300 rounded px-3 py-2 focus:outline-none focus:border-indigo-500">
+              <p id="error-score3" class="hidden text-rose-600 text-sm mt-1"></p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button type="submit" class="bg-indigo-600 text-white px-6 py-2.5 rounded font-semibold hover:bg-indigo-700">
+              Hitung Nilai
+            </button>
+            <button type="button" id="reset-button" class="bg-white border border-slate-300 text-slate-700 px-6 py-2.5 rounded font-semibold hover:bg-slate-100">
+              Reset
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <div class="space-y-6">
+        <section class="bg-emerald-50 rounded-lg shadow-sm border border-emerald-200 p-6">
+          <h2 class="text-xl font-bold text-emerald-900 mb-3">Hasil Perhitungan</h2>
+          <div id="result-empty" class="text-slate-600">
+            Belum ada perhitungan. Isi form di samping lalu klik Hitung Nilai.
+          </div>
+          <div id="result" class="hidden text-slate-700">
+            <p><span class="font-semibold">Nama:</span> <span id="out-name"></span></p>
+            <p><span class="font-semibold">NIM:</span> <span id="out-nim"></span></p>
+            <div class="grid grid-cols-3 gap-2 text-center mt-4 pt-4 border-t border-emerald-200">
+              <div>
+                <p class="text-slate-500 text-sm">Rata-rata</p>
+                <p id="out-average" class="text-2xl font-bold text-emerald-900"></p>
+              </div>
+              <div>
+                <p class="text-slate-500 text-sm">Nilai Huruf</p>
+                <p id="out-letter" class="text-2xl font-bold text-emerald-900"></p>
+              </div>
+              <div>
+                <p class="text-slate-500 text-sm">Bobot</p>
+                <p id="out-point" class="text-2xl font-bold text-emerald-900"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+          <h2 class="text-xl font-bold text-indigo-900 mb-4">Riwayat Perhitungan</h2>
+          <p id="history-empty" class="text-slate-500">Belum ada data yang dihitung.</p>
+          <div class="overflow-x-auto">
+            <table id="history-table" class="hidden w-full text-sm text-left border-collapse">
+              <thead class="bg-slate-800 text-white">
+                <tr>
+                  <th class="px-3 py-2">Nama</th>
+                  <th class="px-3 py-2">NIM</th>
+                  <th class="px-3 py-2">Rata-rata</th>
+                  <th class="px-3 py-2">Huruf</th>
+                  <th class="px-3 py-2">Bobot</th>
+                </tr>
+              </thead>
+              <tbody id="history-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-300 py-5">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between text-sm gap-2">
+      <p>&copy; 2026 Evan Natanael</p>
+      <p>Tugas Akhir Web Programming I</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/grade.js"></script>
+</body>
+</html>
